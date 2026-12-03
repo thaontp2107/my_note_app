@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Notes</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>My Notes</h1>
+    </header>
+
+    <section id="notesList" class="notes-list" aria-label="Danh sách ghi chú">
+      <!-- Ghi chú được tạo bằng JavaScript -->
+    </section>
+
+    <button class="add-button" id="openModal" aria-label="Thêm ghi chú">+</button>
+  </main>
+
+  <div class="overlay hidden" id="noteOverlay">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <h2 id="modalTitle">Thêm ghi chú</h2>
+
+      <form id="noteForm">
+        <input id="noteTitle" type="text" placeholder="Tiêu đề" maxlength="80" required>
+        <textarea id="noteContent" placeholder="Nội dung" rows="3" required></textarea>
+
+        <div class="modal-actions">
+          <button type="button" class="cancel-button" id="cancelModal">Hủy</button>
+          <button type="submit" class="save-button">Lưu</button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
